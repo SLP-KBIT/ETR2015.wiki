@@ -3,7 +3,8 @@
 ## 概要
 
 モデルシートに関するタスクを管理するWiki
-ここに追加するタスクは，マイルストーン[モデルシートα完成](https://github.com/SLP-KBIT/ETR2015/milestones/モデルシートα完成)までのものとする．
+ここに追加するタスクは，
+マイルストーン[モデルシートα完成](https://github.com/SLP-KBIT/ETR2015/milestones/モデルシートα完成)までのものとする．
 
 ## Tasks
 - - -
