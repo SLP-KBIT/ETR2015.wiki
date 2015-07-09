@@ -27,5 +27,5 @@ Wiki + ソフトフェアカンバンでやってみたいなーと
 
 ### 参考ページ
 - - -
-[開発者のタスク管理をGitHubで行ったらうまくいった話](http://dev.classmethod.jp/tool/git/github-issue-driven-dev/)
-[はてなブログチームの開発フローとGitHub](http://www.publickey1.jp/blog/14/githubgithub_kaigi_2014.html)
+- [開発者のタスク管理をGitHubで行ったらうまくいった話](http://dev.classmethod.jp/tool/git/github-issue-driven-dev/)
+- [はてなブログチームの開発フローとGitHub](http://www.publickey1.jp/blog/14/githubgithub_kaigi_2014.html)
