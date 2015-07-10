@@ -14,7 +14,7 @@
 
 - [ ] モデルシート完成
   - [ ] １ページ目完成
-    - [ ] １ページ目のサンプル子タスク [issue#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
+    - [x] １ページ目のサンプル子タスク [issue#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
   - [ ] ２ページ目完成 
   - [ ] ３ページ目完成
   - [ ] ４ページ目完成
