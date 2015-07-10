@@ -13,7 +13,7 @@
     - [ ] 各ページのタイトル決め　[#8](https://github.com/SLP-KBIT/ETR2015/issues/8)
   - [ ] フレーム作成
 
-- [ ] モデルシート完成 〆08.09
+- [ ] モデルシート完成 〆08.09 辻、勝村、斎藤、薬師寺
   - [ ] １ページ目完成 
     - [x] １ページ目のサンプル子タスク [#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
     - [ ] plantUMLで書かれたUseCase図をAstah*で書き直し
