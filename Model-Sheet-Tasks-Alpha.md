@@ -17,7 +17,7 @@
   - [ ] １ページ目完成 〆07.16
     - [x] １ページ目のサンプル子タスク [#4](https://github.com/SLP-KBIT/ETR2015/issues/4) 〆07.10
     - [ ] plantUMLで書かれたUseCase図をAstah*で書き直し [#11](https://github.com/SLP-KBIT/ETR2015/issues/11)  〆07.16 勝村
-   - [ ] ２ページ目完成 〆07.22
+  - [ ] ２ページ目完成 〆07.22
     - [ ] plantUMLで書かれたClass図をAstah*で書き直し 〆07.19 辻
     - [ ] 設計思想 〆07.22 斎藤、薬師寺
   - [ ] ３ページ目完成 〆07.28
