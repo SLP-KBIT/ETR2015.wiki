@@ -10,12 +10,12 @@
 ## Tasks
 - [ ] 事前準備
   - [ ] ページそれぞれのシート構成の考案
-    - [ ] 各ページのタイトル決め
+    - [ ] 各ページのタイトル決め　[#8](https://github.com/SLP-KBIT/ETR2015/issues/8)
   - [ ] フレーム作成
 
 - [ ] モデルシート完成
   - [ ] １ページ目完成
-    - [x] １ページ目のサンプル子タスク [issue#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
+    - [x] １ページ目のサンプル子タスク [#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
   - [ ] ２ページ目完成 
   - [ ] ３ページ目完成
   - [ ] ４ページ目完成
