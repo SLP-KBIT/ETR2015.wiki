@@ -8,13 +8,13 @@
 マイルストーン[モデルシートα完成](https://github.com/SLP-KBIT/ETR2015/milestones/モデルシートα完成)までのものとする．
 
 ## Tasks
-- [ ] 事前準備
+- [ ] 事前準備 
   - [ ] ページそれぞれのシート構成の考案
     - [ ] 各ページのタイトル決め　[#8](https://github.com/SLP-KBIT/ETR2015/issues/8)
   - [ ] フレーム作成
 
-- [ ] モデルシート完成
-  - [ ] １ページ目完成
+- [ ] モデルシート完成 〆08.09
+  - [ ] １ページ目完成 
     - [x] １ページ目のサンプル子タスク [#4](https://github.com/SLP-KBIT/ETR2015/issues/4)
     - [ ] plantUMLで書かれたUseCase図をAstah*で書き直し
   - [ ] ２ページ目完成
