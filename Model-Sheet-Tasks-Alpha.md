@@ -25,8 +25,7 @@
     - [ ] plantUMLで書かれたUseCase図をAstah*で書き直し [#11](https://github.com/SLP-KBIT/ETR2015/issues/11)  〆07.16 勝村
   - [ ] ２ページ目完成 〆07.22
     - [ ] plantUMLで書かれたClass図をAstah*で書き直し 〆07.19 辻
-    - [ ] 設計思想のドキュメント化 〆07.22 辻
-      > [成果物](https://github.com/SLP-KBIT/ETR2015/blob/master/diagram/class/concept/README.md)
+    - [ ] 設計思想のドキュメント化 〆07.22 辻 [成果物](https://github.com/SLP-KBIT/ETR2015/blob/master/diagram/class/concept/README.md)
   - [ ] ３ページ目完成 〆07.28
     - [ ] 必要タスク洗い出し〆 07.17
   - [ ] ４ページ目完成 〆08.03
