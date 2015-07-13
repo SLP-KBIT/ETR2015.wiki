@@ -10,7 +10,7 @@
 ## Tasks
 - [ ] 事前準備 
   - [ ] ページそれぞれのシート構成の考案
-    - [ ] 各ページのタイトル決め　[#8](https://github.com/SLP-KBIT/ETR2015/issues/8) 〆07.13 辻、勝村
+    - [x] 各ページのタイトル決め　[#8](https://github.com/SLP-KBIT/ETR2015/issues/8) 〆07.13 辻、勝村
     - [ ] フレーム作成 [#10](https://github.com/SLP-KBIT/ETR2015/issues/10) 〆 07.15 斎藤
     - [ ] 各ページに載せる内容のリスト作成 [#15](https://github.com/SLP-KBIT/ETR2015/issues/15) 〆 07.22
        - [ ] １ページ目のリスト 〆 07.15
